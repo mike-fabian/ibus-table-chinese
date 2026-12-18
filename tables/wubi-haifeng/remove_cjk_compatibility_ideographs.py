@@ -19,7 +19,12 @@ Improves the wubi-haifeng86 and the wubi-jidian86.txt tables to resolve:
 
 https://github.com/kaio/ibus-table/issues/76
 
-by removing all lines containing CJK COMPATIBILITY IDEOGRAPHs.
+by removing all lines containing CJK COMPATIBILITY IDEOGRAPHs that have
+a canonical decomposition, i.e. duplicates of unified ideographs. The 12
+characters of the CJK Compatibility Ideographs block that are unified
+ideographs themselves (U+FA0E, U+FA0F, U+FA11, U+FA13, U+FA14, U+FA1F,
+U+FA21, U+FA23, U+FA24, U+FA27, U+FA28, U+FA29) duplicate nothing and are
+kept, see https://www.unicode.org/faq/char_combmark.html
 '''
 
 from typing import Any
@@ -62,7 +67,8 @@ def remove_cjk_compatibility_ideographs(inputfilename: str, outputfilename: str)
             skip_line = False
             for char in line:
                 unicode_name = unicodedata.name(char, '')
-                if unicode_name.startswith('CJK COMPATIBILITY IDEOGRAPH'):
+                if (unicode_name.startswith('CJK COMPATIBILITY IDEOGRAPH')
+                        and unicodedata.decomposition(char)):
                     skip_line = True
             if not skip_line:
                 output_lines.append(line)

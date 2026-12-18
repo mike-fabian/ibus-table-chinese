@@ -1,13 +1,16 @@
 # wubi-haifeng
-# It takes very long to generate the table from scratch
-#ADD_CUSTOM_COMMAND(OUTPUT wubi-haifeng86.UTF-8
-#    COMMAND convertTable.sh
-#    COMMENT "Building wubi-haifeng86.UTF-8"
-#    )
+# wubi-haifeng86 and wubi-haifeng98 are generated from the master tables of the
+# Haifeng Wubi project (https://github.com/haifengwubi/haifengwubi) by its
+# tools/hfwb.py; please send changes to the tables there.
 
 MAKE_TABLE_SOURCE_TXT(${CMAKE_CURRENT_BINARY_DIR}/wubi-haifeng86.txt
     ${CMAKE_SOURCE_DIR}/tables/wubi-haifeng/wubi-haifeng86.head
     ${CMAKE_SOURCE_DIR}/tables/wubi-haifeng/wubi-haifeng86.UTF-8
     ${CMAKE_SOURCE_DIR}/tables/wubi-haifeng/wubi-haifeng86.tail)
-CONVERT_DB(wubi-haifeng "${CMAKE_CURRENT_BINARY_DIR}/wubi-haifeng86.txt")
-
+MAKE_TABLE_SOURCE_TXT(${CMAKE_CURRENT_BINARY_DIR}/wubi-haifeng98.txt
+    ${CMAKE_SOURCE_DIR}/tables/wubi-haifeng/wubi-haifeng98.head
+    ${CMAKE_SOURCE_DIR}/tables/wubi-haifeng/wubi-haifeng98.UTF-8
+    ${CMAKE_SOURCE_DIR}/tables/wubi-haifeng/wubi-haifeng98.tail)
+CONVERT_DB(wubi-haifeng
+    "${CMAKE_CURRENT_BINARY_DIR}/wubi-haifeng86.txt"
+    "${CMAKE_CURRENT_BINARY_DIR}/wubi-haifeng98.txt")
