@@ -1,0 +1,38 @@
+### 海峰五笔98 码表（ibus-table）
+### 由 haifengwubi 项目的 tools/hfwb.py 从主码表生成，请勿手改。
+### https://github.com/haifengwubi/haifengwubi
+###
+### Changelog
+### Ding-Yi Chen <dchen at redhat.com>
+###     - Initial ibus-table-chinese packaging.
+### SUN Haifeng <okuc at 163.com>
+###     - Original Haifeng Wubi author
+###     - Haifeng Wubi v10.0.0: new code table and mid-size lexicon
+
+BEGIN_DEFINITION
+LICENSE = 0BSD
+AUTHOR = SUN Haifeng <okuc at 163.com>
+UUID = e5d878d4-ea85-4076-bd72-0b1cfc78bfdc
+SERIAL_NUMBER = 20261220
+ICON = wubi-haifeng98.svg
+NAME = WuBiHaifeng98
+NAME.zh_CN = 海峰五笔98
+NAME.zh_TW = 海峰五筆98
+NAME.zh_HK = 海峰五筆98
+LANGUAGES = zh_CN,zh_SG,zh_TW,zh_HK
+### cm4：显示全部字符且不按简繁重排，保持码表设定的上屏顺序
+LANGUAGE_FILTER = cm4
+SYMBOL = 海98
+STATUS_PROMPT = 海98
+DEF_FULL_WIDTH_PUNCT = TRUE
+DEF_FULL_WIDTH_LETTER = FALSE
+MAX_KEY_LENGTH = 4
+VALID_INPUT_CHARS = abcdefghijklmnopqrstuvwxyz
+USER_CAN_DEFINE_PHRASE = TRUE
+PINYIN_MODE = TRUE
+SUGGESTION_MODE = TRUE
+### 默认按使用频度调序：常用的候选往前排，从不改选的词序不受影响；用户可在设置里关掉
+DYNAMIC_ADJUST = TRUE
+RULES = ce2:p11+p12+p21+p22;ce3:p11+p21+p31+p32;ca4:p11+p21+p31+p-11
+END_DEFINITION
+BEGIN_TABLE
