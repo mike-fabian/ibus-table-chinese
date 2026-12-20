@@ -10,7 +10,7 @@
 ###     - Haifeng Wubi v10.0.0: new code table and mid-size lexicon
 
 BEGIN_DEFINITION
-LICENSE = 0BSD
+LICENSE = BSD-3-Clause
 AUTHOR = SUN Haifeng <okuc at 163.com>
 UUID = b9ecb257-6d22-46db-9ad2-7e0cebb69df3
 SERIAL_NUMBER = 20261220

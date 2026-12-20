@@ -34,6 +34,6 @@
     <lang percentage="100">zh_SG</lang>
     <lang percentage="100">zh_TW</lang>
   </languages>
-  <project_license>GPL-3.0-or-later</project_license>
+  <project_license>BSD-3-Clause</project_license>
   <update_contact>mfabian@redhat.com</update_contact>
 </component>
