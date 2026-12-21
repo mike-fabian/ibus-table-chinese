@@ -1,3 +1,9 @@
+Release 1.8.16
+
+- wubi-haifeng: update Haifeng Wubi 86 to v10, add Haifeng Wubi 98.
+  By SUN Haifeng (孙海峰), the author of Haifeng Wubi.
+  (See: https://github.com/mike-fabian/ibus-table-chinese/pull/16)
+
 Release 1.8.15
 
 - Weight cangjie5 candidates from private use areas lower than all others
