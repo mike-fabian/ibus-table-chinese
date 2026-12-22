@@ -7,13 +7,13 @@
 ###     - Initial ibus-table-chinese packaging.
 ### SUN Haifeng <okuc at 163.com>
 ###     - Original Haifeng Wubi author
-###     - Haifeng Wubi v10.0.0: new code table and mid-size lexicon
+###     - Haifeng Wubi v10.0.1: new code table and mid-size lexicon
 
 BEGIN_DEFINITION
 LICENSE = BSD-3-Clause
 AUTHOR = SUN Haifeng <okuc at 163.com>
 UUID = e5d878d4-ea85-4076-bd72-0b1cfc78bfdc
-SERIAL_NUMBER = 20261220
+SERIAL_NUMBER = 20261222
 ICON = wubi-haifeng98.svg
 NAME = WuBiHaifeng98
 NAME.zh_CN = 海峰五笔98
@@ -22,8 +22,8 @@ NAME.zh_HK = 海峰五筆98
 LANGUAGES = zh_CN,zh_SG,zh_TW,zh_HK
 ### cm4：显示全部字符且不按简繁重排，保持码表设定的上屏顺序
 LANGUAGE_FILTER = cm4
-SYMBOL = 海98
-STATUS_PROMPT = 海98
+SYMBOL = 峰
+STATUS_PROMPT = 峰
 DEF_FULL_WIDTH_PUNCT = TRUE
 DEF_FULL_WIDTH_LETTER = FALSE
 MAX_KEY_LENGTH = 4

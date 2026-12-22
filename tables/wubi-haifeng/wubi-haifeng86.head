@@ -7,13 +7,13 @@
 ###     - Initial ibus-table-chinese packaging.
 ### SUN Haifeng <okuc at 163.com>
 ###     - Original Haifeng Wubi author
-###     - Haifeng Wubi v10.0.0: new code table and mid-size lexicon
+###     - Haifeng Wubi v10.0.1: new code table and mid-size lexicon
 
 BEGIN_DEFINITION
 LICENSE = BSD-3-Clause
 AUTHOR = SUN Haifeng <okuc at 163.com>
 UUID = b9ecb257-6d22-46db-9ad2-7e0cebb69df3
-SERIAL_NUMBER = 20261220
+SERIAL_NUMBER = 20261222
 ICON = wubi-haifeng86.svg
 NAME = WuBiHaifeng86
 NAME.zh_CN = 海峰五笔86
