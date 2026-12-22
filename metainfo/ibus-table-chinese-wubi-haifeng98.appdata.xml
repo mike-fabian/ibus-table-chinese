@@ -35,7 +35,7 @@
     <lang percentage="100">zh_TW</lang>
   </languages>
   <project_license>BSD-3-Clause</project_license>
-  <developer id="io.github.imsunhaifeng">`
+  <developer id="io.github.imsunhaifeng">
     <name>SUN Haifeng (孙海峰)</name>
   </developer>
   <update_contact>mfabian@redhat.com</update_contact>
